@@ -816,6 +816,16 @@ h2 {
   margin-top: 8px;
 }
 
+.comments .cmt-alt {
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+  background: var(--accent-soft);
+  border-radius: 10px;
+}
+
 /* ---------- 页脚 ---------- */
 
 .foot {

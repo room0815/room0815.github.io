@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方块世界 · 竹意飞梦</title>
+<meta name="description" content="给视障用户做的体素沙盒游戏：用耳朵听位置、听危险、听方块，11 步语音引导从走到合成。">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="../../index.html"><i aria-hidden="true"></i>竹意飞梦</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../../index.html">作品</a>
+      <a href="../../notes.html">在折腾</a>
+      <a href="../../guestbook.html">留言</a>
+      <a href="../../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <div class="proj-head">
+    <p class="eyebrow"><i aria-hidden="true"></i>安卓 · Luanti 引擎 · Lua 无障碍层</p>
+    <h1>方块世界</h1>
+    <p class="lede">给视障用户做的体素沙盒：用耳朵听方向、听危险、听方块。</p>
+    <div class="proj-meta">
+      <span class="tag tag-ok">可用</span>
+      <span class="chip">平台 <b>Android</b></span>
+      <span class="chip">版本 <b>1.5.0</b></span>
+      <span class="chip">语音 <b>内置 105 条</b></span>
+    </div>
+    <div class="entries">
+      <a class="btn" href="https://mc-blind-access.app.workbuddy.host/?sharecode=OVVRMYQZP3">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>
+        下载完整版
+      </a>
+      <a class="btn-quiet" href="https://echo-workshop.app.workbuddy.host/opensource.html?sharecode=PI2OGVRR24">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        开源说明与中文版
+      </a>
+    </div>
+  </div>
+
+  <section class="proj-body" aria-labelledby="pro">
+    <h2 id="pro">问题</h2>
+    <p>体素沙盒的玩法全写在画面上：面前是什么方块、脚下是不是坑、旁边有没有岩浆，都得看。屏幕朗读在这个场景里没用——它念的是界面文字，念不出眼前那堵墙。</p>
+  </section>
+
+  <section class="proj-body" aria-labelledby="how">
+    <h2 id="how">做法</h2>
+    <ul>
+      <li>准星指到哪，就念出那个方块的名字；声音从哪边来，东西就在哪边，靠左右声道分辨方位。</li>
+      <li>走路时每隔两秒一声轻响：高音是前面通，低音是撞墙；前方是坑、附近有岩浆或水，提前报警。</li>
+      <li>聊天框打 <b>/scan</b> 念周围八个方向有什么、几格远；<b>/here</b> 念脚下是什么、现在多高；<b>/menu</b> 开语音菜单调语速。</li>
+      <li>11 步语音引导从走、转、挖、合成一路带到放方块。每步 18 秒没动静就重讲，讲满三轮由向导替你做掉并说明怎么做的，不把人钉死在某一步。</li>
+      <li>教具直接送到面前：挖的那一步，正前方两格砌一面三格宽的土墙，把视线扳到墙心，屏幕正中一定是土。</li>
+      <li>内置 105 条引导语音（20.9 MB，不压缩存放），装完就能说话，不用联网、不用另装语音引擎。</li>
+    </ul>
+  </section>
+
+  <section class="proj-body" aria-labelledby="tech">
+    <h2 id="tech">技术说明</h2>
+    <ul>
+      <li>底座是开源游戏 Luanti（原 Minetest，LGPL-2.1），玩法、地形、联机全部现成，没有重写引擎。</li>
+      <li>只写无障碍层：一个独立的 Lua 客户端模组，游戏本体一行不改，另加一层薄桥接处理语音与触摸。</li>
+      <li>空间音频用引擎原生的定点播放，按声源相对玩家的位置做左右声像与距离衰减；音高表达高度差。</li>
+      <li>三个包内容完全一致，只有处理器不同：arm64（2017 年后主流机型，首选）、arm32（老机型）、x86_64（模拟器）。</li>
+      <li>界面与音效不用原版素材，全部自绘自合成，没有版权问题。</li>
+    </ul>
+  </section>
+
+  <section class="proj-body" aria-labelledby="ver">
+    <h2 id="ver">版本</h2>
+    <p>中文版 1.5.0 修了三处：覆盖安装后读屏消失（提高内部版本号，强制重新解压，存档不丢）；关掉屏幕朗读后不用回来点确认，程序自己检测到就往下走；整句朗读的通道修好，问「周围有什么」「脚下是什么」能正常念出来。</p>
+    <p class="hint">装法：安装包复制到手机点开装，首次打开会解压约 100 MB 资源，屏幕上是进度条，等一到三分钟，别退出、别锁屏。建议戴耳机，左右听得更清楚。</p>
+  </section>
+
+  <section class="proj-body" aria-labelledby="fb">
+    <h2 id="fb">反馈</h2>
+    <p>装不上、听不清方位、某一步卡住，可以写在下面的评论里，也可以写信到 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a>。写清手机型号、安卓版本和耳机情况，我照着复现。</p>
+  </section>
+
+  <section class="comments" aria-labelledby="cmt">
+    <h2 id="cmt">评论</h2>
+    <p class="cmt-note">用 GitHub 账号登录就能留言。评论存在本仓库的 Discussions 里，不进页面文件，也不收集邮箱。</p>
+    <p class="cmt-alt">读屏读不到下面这块、或者一直转圈加载不出来，直接去 <a href="https://github.com/room0815/room0815.github.io/discussions">GitHub 讨论区</a> 发帖，我一样能收到。</p>
+    <div class="giscus"></div>
+    <script src="https://giscus.app/client.js"
+      data-repo="room0815/room0815.github.io"
+      data-repo-id="R_kgDOWGQ14w"
+      data-category="General"
+      data-category-id="DIC_kwDOWGQ1484DMnnN"
+      data-mapping="pathname"
+      data-strict="0"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-input-position="top"
+      data-theme="preferred_color_scheme"
+      data-lang="zh-CN"
+      crossorigin="anonymous"
+      async>
+    </script>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="foot-brand">竹意飞梦</p>
+      <p class="foot-note">无障碍软件与设备固件。做得慢，但都在维护。</p>
+    </div>
+    <ul>
+      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
+      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
