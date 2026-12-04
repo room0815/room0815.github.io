@@ -2,89 +2,74 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>竹意飞梦 · 作品</title>
-<meta name="description" content="音频工具和无障碍交互的实践记录，每个项目都标明真实进度。">
-<link rel="stylesheet" href="./assets/css/site.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竹意飞梦</title>
+<meta name="description" content="竹意飞梦的站点入口：作品集，以及后续上线的其他页面。">
+<link rel="stylesheet" href="./portfolio/assets/css/site.css">
 </head>
 <body>
-<a class="skip" href="#main">跳到正文</a>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./index.html">竹意飞梦</a>
-    <nav aria-label="主导航">
-      <a href="./index.html" aria-current="page">作品</a>
-      <a href="./notes.html">在折腾</a>
-      <a href="./about.html">关于</a>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="./index.html"><i aria-hidden="true"></i>竹意飞梦</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="./portfolio/index.html">作品集</a>
+      <a href="https://github.com/room0815">代码</a>
     </nav>
   </div>
 </header>
 
-<main id="main">
-  <div class="wrap">
+<main class="wrap" id="main">
 
-    <section class="hero">
-      <h1>我做东西，<br>也把它交出去。</h1>
-      <p class="lead">现在主攻音频工具和无障碍交互。每个项目都标了真实进度，没做完的不会写成做完了。</p>
-      <a class="btn" href="./projects/rhythm-box/">看律动盒</a>
-    </section>
-
-    <h2 class="section-label">作品</h2>
-    <div class="cards">
-
-      <a class="card" href="./projects/rhythm-box/">
-        <div class="card-top">
-          <h3>律动盒</h3>
-          <span class="pill live">可用</span>
-        </div>
-        <p>练琴、排鼓、找节拍要开三四个应用，视障用户还基本用不了。</p>
-        <p>安卓客户端按读屏可用的顺序排界面，节拍器、钢琴、调音、鼓机、木鱼收在一个应用里，声音全部来自真实乐器采样。</p>
-        <span class="go">看详情 →</span>
+  <section class="hero">
+    <p class="eyebrow"><i aria-hidden="true"></i>站点入口</p>
+    <h1>先把入口留好。</h1>
+    <p class="lede">这里放已经上线的站点。目前只有作品集，后面做什么再往后加，地址不会互相打架。</p>
+    <div class="actions">
+      <a class="btn" href="./portfolio/index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/></svg>
+        进作品集
       </a>
-
-      <a class="card" href="./projects/echo-craft/">
-        <div class="card-top">
-          <h3>回声工坊</h3>
-          <span class="pill doc">设计阶段</span>
-        </div>
-        <p>《我的世界》手机端没有可用的读屏方案，盲人玩家基本没法操作。</p>
-        <p>用五分区热区替代焦点链，触觉与空间音频并行传递信息，服务端负责世界语义与语音调度。</p>
-        <span class="go">看设计 →</span>
-      </a>
-
     </div>
+  </section>
 
-    <h2 class="section-label">能拿走的</h2>
-    <ul class="gifts">
+  <section class="sec" aria-labelledby="list">
+    <div class="sec-head">
+      <h2 id="list">已上线</h2>
+      <span class="sec-note">一个地址一个站点</span>
+    </div>
+    <ul class="res">
       <li>
-        <a href="https://github.com/room0815/rhythm-box" target="_blank" rel="noopener">律动盒全栈源码</a>
-        <span class="meta">公开仓库，客户端 + 服务端 + 文档</span>
-      </li>
-      <li>
-        <a href="./projects/echo-craft/">回声工坊设计文档</a>
-        <span class="meta">四层架构与接口契约</span>
-      </li>
-      <li>
-        <a href="https://github.com/room0815/room0815.github.io" target="_blank" rel="noopener">本站模板</a>
-        <span class="meta">纯静态，直接换文字</span>
+        <span class="res-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/></svg>
+        </span>
+        <span class="res-text">
+          <a href="./portfolio/index.html">作品集</a>
+          <span class="use">律动盒、方块世界与元问卷，含源码入口与留言板</span>
+        </span>
+        <span class="go" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </span>
       </li>
     </ul>
+  </section>
 
-    <h2 class="section-label">在折腾</h2>
-    <ul class="notes">
-      <li><a href="./notes.html"><time datetime="2026-12-04">2026.12.04</time><span>律动盒源码归档，客户端、服务端、音源分包</span></a></li>
-      <li><a href="./notes.html"><time datetime="2026-11-23">2026.11.23</time><span>整理 9 个 Minecraft 开源复刻项目，标注编译与许可限制</span></a></li>
-      <li><a href="./notes.html"><time datetime="2026-11-18">2026.11.18</time><span>回声工坊文档到 v1.1，接口契约先冻结再写码</span></a></li>
-    </ul>
-
-  </div>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    邮箱 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a> · GitHub <a href="https://github.com/room0815" target="_blank" rel="noopener">github.com/room0815</a>
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="foot-brand">竹意飞梦</p>
+      <p class="foot-note">无障碍软件与设备固件。做得慢，但都在维护。</p>
+    </div>
+    <ul>
+      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
+      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
+    </ul>
   </div>
 </footer>
+
 </body>
 </html>
