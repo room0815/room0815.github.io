@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回声工坊 · 竹意飞梦</title>
+<meta name="description" content="给《我的世界》手机端做的无障碍方案：五分区热区、触觉与空间音频并行、服务端语音调度。">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">竹意飞梦</a>
+    <nav aria-label="主导航">
+      <a href="../../index.html">作品</a>
+      <a href="../../notes.html">在折腾</a>
+      <a href="../../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="proj-head">
+      <a class="crumb" href="../../index.html">← 全部作品</a>
+      <h1>回声工坊</h1>
+      <p class="sub">《我的世界》手机端的无障碍方案。盲人和低视力玩家现在基本没法玩，问题不在画面，在这游戏的信息全靠眼睛串行地看。</p>
+    </section>
+
+    <div class="body-text" style="margin-top:26px">
+      <p>读屏软件在游戏里会失效，因为它按焦点链一个一个念，玩家想转个视角要等它念完三四个无关元素。方案不去优化念得多快，而是把操作拆成五块固定热区，手指落在哪里就是哪个功能，绕开焦点链。</p>
+      <p>信息也不等语音，走并行通道：空间音频告诉你谁在哪个方向，触觉告诉你脚下是什么材质，语义音效把"僵尸靠近"这类事件压缩成一声。语音只负责补全意图和报警。</p>
+      <p>服务端单独一层，管世界语义、路径规划和语音调度，客户端只管呈现和触觉反馈，两边靠六个接口对接，接口先冻结再写码。</p>
+    </div>
+
+    <dl class="facts">
+      <div class="fact"><dt>状态</dt><dd>设计阶段，文档 v1.1，未开始编码</dd></div>
+      <div class="fact"><dt>平台</dt><dd>Android，Java 侧本地合成兜底</dd></div>
+      <div class="fact"><dt>架构</dt><dd>运行层 / 无障碍逻辑层 / 交互层 / 资源层</dd></div>
+      <div class="fact"><dt>语音</dt><dd>云端模型为主，本地 Piper 兜底</dd></div>
+    </dl>
+
+    <div class="body-text">
+      <p><strong>为什么先写文档：</strong>这套东西一旦开写就是十几个模块互相咬合，接口没定死，改一处就得全盘重来。文档里把入参出参、错误码、状态机和验收标准都写完之后，剩下的才是体力活。</p>
+      <p>文档目前不公开下载，等第一个可运行的原型出来再放。</p>
+    </div>
+
+    <div class="actions" style="margin-top:24px">
+      <a class="btn ghost" href="../../index.html">返回作品</a>
+    </div>
+
+    <section class="comments">
+      <h2>评论</h2>
+      <p>评论需要 GitHub 账号，接入后在下方显示。</p>
+      <!-- giscus 占位：拿到 repo-id 与 category-id 后替换此处
+      <script src="https://giscus.app/client.js"
+              data-repo="用户名/仓库名"
+              data-repo-id="R_xxx"
+              data-category="Comments"
+              data-category-id="DIC_xxx"
+              data-mapping="pathname"
+              data-strict="1"
+              data-reactions-enabled="1"
+              data-emit-metadata="0"
+              data-input-position="top"
+              data-theme="preferred_color_scheme"
+              data-lang="zh-CN"
+              data-loading="lazy"
+              crossorigin="anonymous"
+              async></script>
+      -->
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    邮箱 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a> · GitHub <a href="https://github.com/room0815/" target="_blank" rel="noopener">github.com/room0815</a>
+  </div>
+</footer>
+</body>
+</html>
