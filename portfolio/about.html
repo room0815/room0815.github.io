@@ -9,9 +9,11 @@
 </head>
 <body>
 
+<a class="skip" href="#main">跳到主要内容</a>
+
 <header class="bar">
   <div class="bar-in">
-    <a class="brand" href="./index.html">竹意飞梦</a>
+    <a class="brand" href="./index.html"><i aria-hidden="true"></i>竹意飞梦</a>
     <nav class="nav" aria-label="主导航">
       <a href="./index.html">作品</a>
       <a href="./notes.html">在折腾</a>
@@ -20,23 +22,24 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
   <section class="hero">
+    <p class="eyebrow"><i aria-hidden="true"></i>关于</p>
     <h1>关于</h1>
   </section>
 
-  <section class="sec" aria-labelledby="doing">
+  <section class="sec about-sec" aria-labelledby="doing">
     <h2 id="doing">在做什么</h2>
     <p>做视障用户能独立使用的软件。已经上线的是律动盒（音乐与节奏练习）、元问卷（无障碍问卷）、方块世界（能听声玩的体素沙盒），桌面端有悦键学堂，网页端有声写书台。多数项目是从自己用不顺手开始的。</p>
   </section>
 
-  <section class="sec" aria-labelledby="bg">
+  <section class="sec about-sec" aria-labelledby="bg">
     <h2 id="bg">技术背景</h2>
     <p>安卓写 Kotlin，网页端用 Node 和原生 JS，桌面端是 Electron；设备端写过 ESP32-C3 固件。反反复复做的就是读屏、语音合成、键盘操作、离线运行这几件事。</p>
   </section>
 
-  <section class="sec" aria-labelledby="want">
+  <section class="sec about-sec" aria-labelledby="want">
     <h2 id="want">现在想找什么</h2>
     <p>想找把无障碍当硬指标、而不是验收前补一手的合作方：特殊教育学校、做阅读或办公软件的小团队、需要测视障可用性的产品方。做长期维护，不接一次性交付。</p>
   </section>
@@ -64,7 +67,10 @@
 
 <footer class="foot">
   <div class="foot-in">
-    <p>竹意飞梦 · 无障碍软件与设备固件</p>
+    <div>
+      <p class="foot-brand">竹意飞梦</p>
+      <p class="foot-note">无障碍软件与设备固件。做得慢，但都在维护。</p>
+    </div>
     <ul>
       <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
       <li><a href="https://github.com/room0815">github.com/room0815</a></li>
