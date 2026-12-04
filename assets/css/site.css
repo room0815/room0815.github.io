@@ -429,9 +429,21 @@ h1 {
 }
 
 .hint {
-  margin: 14px 0 0;
+  margin: 16px 0 0;
   font-size: 15px;
   color: var(--muted);
+}
+
+.comments {
+  margin-top: 48px;
+  padding: 22px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 14px;
+  color: var(--muted);
+}
+
+.comments h2 {
+  margin-top: 0;
 }
 
 /* ---------- 页脚 ---------- */
@@ -478,7 +490,7 @@ h1 {
 
 /* ---------- 手机端 ---------- */
 
-@media (max-width: 759px) {
+@media (max-width: 759.98px) {
   .bar-in {
     padding: 0 16px;
     gap: 12px;
