@@ -2,17 +2,18 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>关于 · 竹意飞梦</title>
-<meta name="description" content="在做什么、技术背景、现在想找什么样的合作。">
+<meta name="description" content="在做的事、技术背景、现在想找什么样的合作。">
 <link rel="stylesheet" href="./assets/css/site.css">
 </head>
 <body>
+<a class="skip" href="#main">跳到正文</a>
 
-<header class="bar">
-  <div class="bar-in">
+<header class="site-header">
+  <div class="wrap">
     <a class="brand" href="./index.html">竹意飞梦</a>
-    <nav class="nav" aria-label="主导航">
+    <nav aria-label="主导航">
       <a href="./index.html">作品</a>
       <a href="./notes.html">在折腾</a>
       <a href="./about.html" aria-current="page">关于</a>
@@ -20,57 +21,33 @@
   </div>
 </header>
 
-<main class="wrap">
+<main id="main">
+  <div class="wrap">
+    <section class="proj-head">
+      <h1>关于</h1>
+      <p class="sub">做音频工具和无障碍交互，习惯先把接口定死再动手。</p>
+    </section>
 
-  <section class="hero">
-    <h1>关于</h1>
-  </section>
-
-  <section class="sec" aria-labelledby="doing">
-    <h2 id="doing">在做什么</h2>
-    <p>做视障用户能独立使用的软件。已经上线的是律动盒（音乐与节奏练习）、元问卷（无障碍问卷）、方块世界（能听声玩的体素沙盒），桌面端有悦键学堂，网页端有声写书台。多数项目是从自己用不顺手开始的。</p>
-  </section>
-
-  <section class="sec" aria-labelledby="bg">
-    <h2 id="bg">技术背景</h2>
-    <p>安卓写 Kotlin，网页端用 Node 和原生 JS，桌面端是 Electron；设备端写过 ESP32-C3 固件。反反复复做的就是读屏、语音合成、键盘操作、离线运行这几件事。</p>
-  </section>
-
-  <section class="sec" aria-labelledby="want">
-    <h2 id="want">现在想找什么</h2>
-    <p>想找把无障碍当硬指标、而不是验收前补一手的合作方：特殊教育学校、做阅读或办公软件的小团队、需要测视障可用性的产品方。做长期维护，不接一次性交付。</p>
-  </section>
-
-  <div class="facts">
-    <div class="fact">
-      <div class="k">现在</div>
-      <div class="v">独立开发，安卓与网页两端</div>
+    <div class="body-text" style="margin-top:24px">
+      <p>现在手上两件事：一件是律动盒，安卓端把节拍器、钢琴、鼓机收在一个应用里，配服务端管资源；另一件是回声工坊，给《我的世界》手机端做无障碍方案，靠分区热区、触觉和空间音频绕开读屏的焦点链。</p>
+      <p>技术栈偏移动端与嵌入式：安卓客户端、Node 与 SQLite 做后端，ESP32 做硬件，语音这块用 Piper 和云端模型。文档写得比代码多，因为改文档比改架构便宜。</p>
+      <p>想找的是能把东西真正做出来的人：一起把某个工具从文档推到能用，或者接手我写了一半的部分。有具体的事，发邮件最快。</p>
     </div>
-    <div class="fact">
-      <div class="k">在找</div>
-      <div class="v">无障碍相关的长期合作</div>
-    </div>
-    <div class="fact">
-      <div class="k">邮箱</div>
-      <div class="v"><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></div>
-    </div>
-    <div class="fact">
-      <div class="k">代码</div>
-      <div class="v"><a href="https://github.com/room0815">github.com/room0815</a></div>
-    </div>
+
+    <dl class="facts">
+      <div class="fact"><dt>现在</dt><dd>律动盒迭代中，回声工坊设计阶段</dd></div>
+      <div class="fact"><dt>在找</dt><dd>能把东西做到能用的合作者</dd></div>
+      <div class="fact"><dt>邮箱</dt><dd><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></dd></div>
+      <div class="fact"><dt>代码</dt><dd><a href="https://github.com/room0815/" target="_blank" rel="noopener">github.com/room0815</a></dd></div>
+    </dl>
+
   </div>
-
 </main>
 
-<footer class="foot">
-  <div class="foot-in">
-    <p>竹意飞梦 · 无障碍软件与设备固件</p>
-    <ul>
-      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
-      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
-    </ul>
+<footer class="site-footer">
+  <div class="wrap">
+    邮箱 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a> · GitHub <a href="https://github.com/room0815/" target="_blank" rel="noopener">github.com/room0815</a>
   </div>
 </footer>
-
 </body>
 </html>
