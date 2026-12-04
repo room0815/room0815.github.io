@@ -2,17 +2,18 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>律动盒 · 竹意飞梦</title>
-<meta name="description" content="给视障用户做的音乐与节奏练习 App，钢琴、节拍、鼓机、曲库。">
+<meta name="description" content="安卓应用，把节拍器、钢琴和鼓机收在一起，自带乐器库采样。">
 <link rel="stylesheet" href="../../assets/css/site.css">
 </head>
 <body>
+<a class="skip" href="#main">跳到正文</a>
 
-<header class="bar">
-  <div class="bar-in">
+<header class="site-header">
+  <div class="wrap">
     <a class="brand" href="../../index.html">竹意飞梦</a>
-    <nav class="nav" aria-label="主导航">
+    <nav aria-label="主导航">
       <a href="../../index.html">作品</a>
       <a href="../../notes.html">在折腾</a>
       <a href="../../about.html">关于</a>
@@ -20,59 +21,49 @@
   </div>
 </header>
 
-<main class="wrap">
+<main id="main">
+  <div class="wrap">
+    <section class="proj-head">
+      <a class="crumb" href="../../index.html">← 全部作品</a>
+      <h1>律动盒</h1>
+      <p class="sub">练琴、排鼓、找节拍得开三四个应用，音源还要另外找。律动盒把这三件事收进一个安卓应用，音源自带。</p>
+    </section>
 
-  <div class="proj-head">
-    <h1>律动盒</h1>
-    <p class="lede">给视障用户做的音乐与节奏练习 App，钢琴、节拍、鼓机、曲库。</p>
-    <span class="tag tag-ok">可用</span>
-  </div>
-
-  <div class="entries">
-    <a class="btn" href="https://rhythmbox.app.workbuddy.host/?sharecode=DUF5M22CAL">打开官网并下载</a>
-  </div>
-
-  <section class="proj-body" aria-labelledby="tech">
-    <h2 id="tech">技术说明</h2>
-    <ul>
-      <li>客户端是安卓原生 Kotlin，音频用采样直接播，不走系统播放器。</li>
-      <li>底部导航压成五个板块，点进去是一屏大按钮，最小点击区 64×58dp。</li>
-      <li>服务端用 Node 内置模块加 node:sqlite，官网、曲库、后台跑在一个进程里。</li>
-      <li>后台能改版本号与公告，App 内连点署名十五次进后台。</li>
-      <li>源码已公开，签名密钥与服务端凭证不在仓库里。</li>
-    </ul>
-  </section>
-
-  <section class="proj-body" aria-labelledby="links">
-    <h2 id="links">入口</h2>
-    <div class="entries">
-      <a class="btn-quiet" href="https://rhythmbox.app.workbuddy.host/?sharecode=DUF5M22CAL">官网与下载</a>
-      <a class="btn-quiet" href="https://github.com/room0815/rhythm-box">源码</a>
-      <a class="btn-quiet" href="https://github.com/room0815/rhythm-box/tree/main/docs">文档</a>
+    <div class="body-text" style="margin-top:26px">
+      <p>应用里分三块：节拍器管速度和拍号，钢琴提供可点按的键盘，鼓机是步进式的循环编辑。三块共用同一套音频输出，切换不用重新加载音源。</p>
+      <p>结构上是客户端加服务端：客户端负责界面和本地发声，服务端管资源分发和用户数据，两边分开部署，客户端换版本不必动服务端。</p>
+      <p>音源分两层，内置采样随安装包发行，保证离线可用；原始乐器库和鼓、木鱼采样单独归档，方便替换音色或做二次加工。</p>
     </div>
-  </section>
 
-  <section class="proj-body" aria-labelledby="fb">
-    <h2 id="fb">反馈</h2>
-    <p>装不上、读屏读错、按钮点不准，写信到 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a>，写清手机型号与读屏软件版本，我照着复现。</p>
-  </section>
+    <dl class="facts">
+      <div class="fact"><dt>状态</dt><dd>可用，全栈源码 7.6.0</dd></div>
+      <div class="fact"><dt>形态</dt><dd>安卓客户端 + 服务端</dd></div>
+      <div class="fact"><dt>安装包</dt><dd>7.3.3，另有 7.0.0、7.3.2 历史版本</dd></div>
+      <div class="fact"><dt>音源</dt><dd>乐器库与鼓、木鱼采样，约 1.3GB</dd></div>
+    </dl>
 
-  <section class="comments" aria-labelledby="cmt">
-    <h2 id="cmt">评论</h2>
-    <p>评论区占位。仓库 Discussions 打开后接 giscus，留言会存在仓库里，不进页面文件。</p>
-  </section>
+    <div class="body-text">
+      <p><strong>源码怎么拿：</strong>客户端、服务端、音源、文档打成六份归档放在网盘，安装包在同一目录。需要的话发邮件说明用途，我回链接。</p>
+      <p>不在页面直接挂下载，是因为音源占地方，也不想让搜索引擎抓到安装包。</p>
+    </div>
 
+    <div class="actions" style="margin-top:24px">
+      <a class="btn" href="mailto:xmg_0706@qq.com?subject=%E7%B4%A2%E5%8F%96%E5%BE%8B%E5%8A%A8%E7%9B%92%E6%BA%90%E7%A0%81">邮件索取源码</a>
+      <a class="btn ghost" href="../../index.html">返回作品</a>
+    </div>
+
+    <section class="comments">
+      <h2>评论</h2>
+      <p>评论需要 GitHub 账号，接入后在下方显示。</p>
+    </section>
+
+  </div>
 </main>
 
-<footer class="foot">
-  <div class="foot-in">
-    <p>竹意飞梦 · 无障碍软件与设备固件</p>
-    <ul>
-      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
-      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
-    </ul>
+<footer class="site-footer">
+  <div class="wrap">
+    邮箱 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a> · GitHub <a href="https://github.com/room0815" target="_blank" rel="noopener">github.com/room0815</a>
   </div>
 </footer>
-
 </body>
 </html>
