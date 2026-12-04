@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>月影狼人 · 竹意飞梦</title>
+<meta name="description" content="给视障玩家做的狼人杀：AI 玩家会说话，流程全用语音旁白播报，全程不用看图。">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="../../index.html"><i aria-hidden="true"></i>竹意飞梦</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../../index.html">作品</a>
+      <a href="../../notes.html">在折腾</a>
+      <a href="../../guestbook.html">留言</a>
+      <a href="../../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <div class="proj-head">
+    <p class="eyebrow"><i aria-hidden="true"></i>网页 · Node 单端口 · DeepSeek AI</p>
+    <h1>月影狼人</h1>
+    <p class="lede">给视障玩家做的狼人杀：AI 玩家会发言，流程靠语音旁白播报。</p>
+    <div class="proj-meta">
+      <span class="tag tag-wip">在做</span>
+      <span class="chip">形态 <b>网页</b></span>
+      <span class="chip">身份 <b>五种</b></span>
+      <span class="chip">AI 人格 <b>10000</b></span>
+    </div>
+    <div class="entries">
+      <a class="btn-quiet" href="./rhythm-box/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 5-7 7 7 7"/></svg>
+        看已完成的作品
+      </a>
+    </div>
+  </div>
+
+  <section class="proj-body" aria-labelledby="pro">
+    <h2 id="pro">问题</h2>
+    <p>狼人杀是靠信息玩的东西，可信息全给成了视觉的：谁坐哪个位置、谁被投出去、天黑了天亮了，都靠玩家自己看。视障玩家只能靠旁边人讲，一局下来别人讲什么他听什么，等于没在玩。</p>
+  </section>
+
+  <section class="proj-body" aria-labelledby="how">
+    <h2 id="how">做法</h2>
+    <ul>
+      <li>流程全部改由语音旁白播报：天黑、守卫睁眼、天亮、竞选警长、发言、放逐，每一步都有声音，不用看屏幕。</li>
+      <li>发言可以按住说话，也可以打字；读屏用户摸到哪里念到哪里，不用在图形界面里找按钮。</li>
+      <li>没人陪的时候跟 AI 打：AI 玩家有自己的性格设定，会互相质疑、会保人、会带节奏，不是只会复读模板。</li>
+      <li>没玩过也能上手：内置一整套规则讲解，一句话规则、五种身份各干什么、一局怎么走、预言家专项、怎么操作，分成五段，想听哪段点哪段。</li>
+      <li>随时能查自己该干什么：「我的身份与任务」一页写清这一夜该睁眼还是闭眼、白天该说什么。</li>
+      <li>能邀请组队，也能进公开房间。</li>
+    </ul>
+  </section>
+
+  <section class="proj-body" aria-labelledby="tech">
+    <h2 id="tech">技术说明</h2>
+    <ul>
+      <li>服务端是一个 Node 单端口进程，零外部依赖，只用内置 http / fs / crypto；前端是原生 JS，没有框架和构建步骤。</li>
+      <li>AI 玩家跑在服务端，密钥不进前端。人格库预生成了一万条，按局抽人。</li>
+      <li>房间令牌走自定义请求头：托管平台的网关会覆盖 Authorization 头，用标准头部会认错人。</li>
+      <li>27 条旁白音频加昼夜两套背景乐，全部本地文件，不依赖在线合成。</li>
+      <li>语音识别与合成有独立接口，识别不通时可以退回打字。</li>
+    </ul>
+  </section>
+
+  <section class="proj-body" aria-labelledby="state">
+    <h2 id="state">现在的状态</h2>
+    <p>代码是完整的，本地 <code>node server.js</code> 就能跑起来，健康检查正常、人格库一万条都加载得动。但 AI 玩家要调外部模型，账号额度用完时自检会返回 402，所以暂时没有开放在线玩。</p>
+    <p class="hint">这一页先摆在站上，是因为东西真的在写，不假装它已经能用。额度补上就把线上入口放出来，再在这里写清楚地址。</p>
+  </section>
+
+  <section class="proj-body" aria-labelledby="fb">
+    <h2 id="fb">反馈</h2>
+    <p>想玩、想帮忙测，或者觉得规则讲得不对，可以写在下面的评论里，也可以写信到 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a>。</p>
+  </section>
+
+  <section class="comments" aria-labelledby="cmt">
+    <h2 id="cmt">评论</h2>
+    <p class="cmt-note">用 GitHub 账号登录就能留言。评论存在本仓库的 Discussions 里，不进页面文件，也不收集邮箱。</p>
+    <p class="cmt-alt">读屏读不到下面这块、或者一直转圈加载不出来，直接去 <a href="https://github.com/room0815/room0815.github.io/discussions">GitHub 讨论区</a> 发帖，我一样能收到。</p>
+    <div class="giscus"></div>
+    <script src="https://giscus.app/client.js"
+      data-repo="room0815/room0815.github.io"
+      data-repo-id="R_kgDOWGQ14w"
+      data-category="General"
+      data-category-id="DIC_kwDOWGQ1484DMnnN"
+      data-mapping="pathname"
+      data-strict="0"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-input-position="top"
+      data-theme="preferred_color_scheme"
+      data-lang="zh-CN"
+      crossorigin="anonymous"
+      async>
+    </script>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="foot-brand">竹意飞梦</p>
+      <p class="foot-note">无障碍软件与设备固件。做得慢，但都在维护。</p>
+    </div>
+    <ul>
+      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
+      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
