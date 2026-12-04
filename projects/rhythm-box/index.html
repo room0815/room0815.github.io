@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>律动盒 · 竹意飞梦</title>
+<meta name="description" content="给视障用户做的音乐与节奏练习 App，钢琴、节拍、鼓机、曲库。">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="../../index.html">竹意飞梦</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../../index.html">作品</a>
+      <a href="../../notes.html">在折腾</a>
+      <a href="../../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="proj-head">
+    <h1>律动盒</h1>
+    <p class="lede">给视障用户做的音乐与节奏练习 App，钢琴、节拍、鼓机、曲库。</p>
+    <span class="tag tag-ok">可用</span>
+  </div>
+
+  <div class="entries">
+    <a class="btn" href="https://rhythmbox.app.workbuddy.host/?sharecode=DUF5M22CAL">打开官网并下载</a>
+  </div>
+
+  <section class="proj-body" aria-labelledby="tech">
+    <h2 id="tech">技术说明</h2>
+    <ul>
+      <li>客户端是安卓原生 Kotlin，音频用采样直接播，不走系统播放器。</li>
+      <li>底部导航压成五个板块，点进去是一屏大按钮，最小点击区 64×58dp。</li>
+      <li>服务端用 Node 内置模块加 node:sqlite，官网、曲库、后台跑在一个进程里。</li>
+      <li>后台能改版本号与公告，App 内连点署名十五次进后台。</li>
+      <li>源码已公开，签名密钥与服务端凭证不在仓库里。</li>
+    </ul>
+  </section>
+
+  <section class="proj-body" aria-labelledby="links">
+    <h2 id="links">入口</h2>
+    <div class="entries">
+      <a class="btn-quiet" href="https://rhythmbox.app.workbuddy.host/?sharecode=DUF5M22CAL">官网与下载</a>
+      <a class="btn-quiet" href="https://github.com/room0815/rhythm-box">源码</a>
+      <a class="btn-quiet" href="https://github.com/room0815/rhythm-box/tree/main/docs">文档</a>
+    </div>
+  </section>
+
+  <section class="comments" aria-labelledby="cmt">
+    <h2 id="cmt">评论</h2>
+    <p>评论区等仓库的 Discussions 打开后再接上。</p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p>竹意飞梦 · 无障碍软件与设备固件</p>
+    <ul>
+      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
+      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
