@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>律动盒 · 竹意飞梦</title>
+<meta name="description" content="安卓应用，把节拍器、钢琴和鼓机收在一起，自带乐器库采样。">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">竹意飞梦</a>
+    <nav aria-label="主导航">
+      <a href="../../index.html">作品</a>
+      <a href="../../notes.html">在折腾</a>
+      <a href="../../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="proj-head">
+      <a class="crumb" href="../../index.html">← 全部作品</a>
+      <h1>律动盒</h1>
+      <p class="sub">给视障用户做的音乐与节奏练习应用。节拍器、钢琴、调音、鼓机、木鱼和伴奏编排收在一个安卓应用里。</p>
+    </section>
+
+    <div class="body-text" style="margin-top:26px">
+      <p>界面上不追求视觉密度，按读屏可用的顺序排元素，核心操作都能盲操作完成。节拍器、钢琴、调音、鼓机、木鱼、伴奏编排共用一套音频输出，切换不重新加载音源。</p>
+      <p>结构上是安卓客户端加 Node 服务端：客户端负责界面和本地发声，服务端管官网、曲库、后台、AI 与离线语音，两边分开部署。声音全部来自真实乐器录音采样，没有合成音。</p>
+      <p>音源分两层，内置采样随安装包发行，保证离线可用；原始乐器库和鼓、木鱼采样单独归档，方便替换音色或做二次加工。</p>
+    </div>
+
+    <dl class="facts">
+      <div class="fact"><dt>状态</dt><dd>线上版 7.8.0，源码 7.6.0（versionCode 63）</dd></div>
+      <div class="fact"><dt>形态</dt><dd>安卓客户端 + 服务端</dd></div>
+      <div class="fact"><dt>平台</dt><dd>Android，Kotlin，界面无 XML 布局</dd></div>
+      <div class="fact"><dt>源码</dt><dd>公开仓库，含客户端、服务端与文档</dd></div>
+    </dl>
+
+    <div class="body-text">
+      <p><strong>源码怎么拿：</strong>客户端、服务端和部署文档都在公开仓库里，直接克隆即可。音源采样与成品安装包体积太大，不在仓库里，需要另说。</p>
+      <p>仓库里不含任何凭证与签名证书，配置全部从环境变量读取，克隆之后要自己注入密钥才能跑起来。</p>
+    </div>
+
+    <div class="actions" style="margin-top:24px">
+      <a class="btn" href="https://rhythmbox.app.workbuddy.host/" target="_blank" rel="noopener">官网下载</a>
+      <a class="btn ghost" href="https://github.com/room0815/rhythm-box" target="_blank" rel="noopener">源码仓库</a>
+      <a class="btn ghost" href="../../index.html">返回作品</a>
+    </div>
+
+    <section class="comments">
+      <h2>评论</h2>
+      <p>评论需要 GitHub 账号，接入后在下方显示。</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    邮箱 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a> · GitHub <a href="https://github.com/room0815" target="_blank" rel="noopener">github.com/room0815</a>
+  </div>
+</footer>
+</body>
+</html>
