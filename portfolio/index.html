@@ -6,8 +6,22 @@
 <title>竹意飞梦 · 作品集</title>
 <meta name="description" content="视障用户能独立使用的软件：律动盒、元问卷。安卓、网页与设备固件。">
 <link rel="stylesheet" href="./assets/css/site.css">
+  <script src="./assets/js/site.js"></script>
 </head>
 <body>
+
+<div class="a11y" role="region" aria-label="显示设置">
+  <div class="a11y-in">
+    <span class="a11y-label" id="a11y-fs-label">字号</span>
+    <button type="button" class="a11y-btn" data-a11y="dec" aria-label="减小字号">A−</button>
+    <input class="a11y-range" id="a11y-range" type="range" min="80" max="180" step="10" value="100" aria-labelledby="a11y-fs-label" aria-valuetext="100%">
+    <output class="a11y-val" id="a11y-fs-val" for="a11y-range">100%</output>
+    <button type="button" class="a11y-btn" data-a11y="inc" aria-label="增大字号">A+</button>
+    <button type="button" class="a11y-btn" data-a11y="reset" aria-label="恢复默认字号并关闭高对比">重置</button>
+    <span class="a11y-sep" aria-hidden="true"></span>
+    <button type="button" class="a11y-btn a11y-toggle" id="a11y-contrast" aria-pressed="false">高对比</button>
+  </div>
+</div>
 
 <a class="skip" href="#main">跳到主要内容</a>
 
