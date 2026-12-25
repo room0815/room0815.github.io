@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朗页 ReadPage · 竹意飞梦</title>
+<meta name="description" content="朗页 ReadPage：装在 Windows 上的桌面网页编辑器，打开就能写、写完导出 HTML，键盘与读屏友好，MIT 开源。">
+<link rel="stylesheet" href="../../assets/css/site.css">
+  <script src="../../assets/js/site.js"></script>
+</head>
+<body>
+
+<div class="a11y" role="region" aria-label="显示设置">
+  <div class="a11y-in">
+    <span class="a11y-label" id="a11y-fs-label">字号</span>
+    <button type="button" class="a11y-btn" data-a11y="dec" aria-label="减小字号">A−</button>
+    <input class="a11y-range" id="a11y-range" type="range" min="80" max="180" step="10" value="100" aria-labelledby="a11y-fs-label" aria-valuetext="100%">
+    <output class="a11y-val" id="a11y-fs-val" for="a11y-range">100%</output>
+    <button type="button" class="a11y-btn" data-a11y="inc" aria-label="增大字号">A+</button>
+    <button type="button" class="a11y-btn" data-a11y="reset" aria-label="恢复默认字号并关闭高对比">重置</button>
+    <span class="a11y-sep" aria-hidden="true"></span>
+    <button type="button" class="a11y-btn a11y-toggle" id="a11y-contrast" aria-pressed="false">高对比</button>
+  </div>
+</div>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="../../index.html"><i aria-hidden="true"></i>竹意飞梦</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../../index.html">作品</a>
+      <a href="../../notes.html">在折腾</a>
+      <a href="../../guestbook.html">留言</a>
+      <a href="../../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <div class="proj-head">
+    <p class="eyebrow"><i aria-hidden="true"></i>Windows 桌面 · Electron · 网页编辑器</p>
+    <h1>朗页 ReadPage</h1>
+    <p class="lede">打开就能写，写完就能发。在本机写内容、排版式、插素材、做检查，导出一份干净的 HTML 就能发给别人。</p>
+    <div class="proj-meta">
+      <span class="tag tag-ok">可用</span>
+      <span class="chip">平台 <b>Windows 10 / 11</b></span>
+      <span class="chip">版本 <b>1.0.0</b></span>
+      <span class="chip">源码 <b>MIT 开源</b></span>
+    </div>
+    <div class="entries">
+      <a class="btn" href="https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>
+        打开官网并下载
+      </a>
+      <a class="btn-quiet" href="https://readpage-official.app.workbuddy.host/downloads/ReadPage-Setup-1.0.0.exe?sharecode=WXFPH6AXMZ">
+        直接下载 EXE
+      </a>
+      <a class="btn-quiet" href="https://github.com/room0815/readpage">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg>
+        源码
+      </a>
+    </div>
+  </div>
+
+  <section class="proj-body" aria-labelledby="tech">
+    <h2 id="tech">技术说明</h2>
+    <ul>
+      <li>桌面外壳使用 Electron 45，开启 contextIsolation、关闭 nodeIntegration；网页链接交给系统默认浏览器打开，不会替换编辑器窗口。</li>
+      <li>设计、拆分、代码三种视图编辑同一份文档；支持图片、视频字幕、链接、表格与四类模板，自动判别 UTF-8 与 GBK 文件。</li>
+      <li>内置九类页面检查（替代文字、标题层级、对比度、表单标签、主内容地标等），支持问题定位与修复、朗读本页。</li>
+      <li>Alt 或 F10 进入菜单，F1 查看快捷键速查表，支持读屏播报、高对比、大字号与系统减少动效设置。</li>
+      <li>安装包大小 112,043,111 字节（约 106.85 MiB），仅当前用户安装、不需要管理员权限，自带卸载程序。</li>
+      <li>安装包未购买商业代码签名证书，Windows SmartScreen 若提示未知发布者，可点「更多信息 → 仍要运行」；官网提供 SHA256 供核对。</li>
+      <li>安装包 SHA256：D3CA0F37018D0A6BD98D3E94B969F8D16401EB192ED4845F13DDD7E58954D777</li>
+    </ul>
+  </section>
+
+  <section class="proj-body" aria-labelledby="fb">
+    <h2 id="fb">反馈</h2>
+    <p>安装、启动或读屏使用遇到问题，可以直接到 <a href="https://github.com/room0815/readpage/issues">GitHub Issues</a> 提问题，也可以写信到 <a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a>。写清 Windows 版本与读屏软件版本，方便复现。</p>
+  </section>
+
+  <section class="comments" aria-labelledby="cmt">
+    <h2 id="cmt">评论</h2>
+    <p class="cmt-note">用 GitHub 账号登录就能留言。评论存在本仓库的 Discussions 里，不进页面文件，也不收集邮箱。</p>
+    <p class="cmt-alt">读屏读不到下面这块、或者一直转圈加载不出来，直接去 <a href="https://github.com/room0815/room0815.github.io/discussions">GitHub 讨论区</a> 发帖，我一样能收到。</p>
+    <div class="giscus"></div>
+    <script src="https://giscus.app/client.js"
+      data-repo="room0815/room0815.github.io"
+      data-repo-id="R_kgDOWGQ14w"
+      data-category="General"
+      data-category-id="DIC_kwDOWGQ1484DMnnN"
+      data-mapping="pathname"
+      data-strict="0"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-input-position="top"
+      data-theme="preferred_color_scheme"
+      data-lang="zh-CN"
+      crossorigin="anonymous"
+      async>
+    </script>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="foot-brand">竹意飞梦</p>
+      <p class="foot-note">无障碍软件与设备固件。做得慢，但都在维护。</p>
+    </div>
+    <ul>
+      <li><a href="mailto:xmg_0706@qq.com">xmg_0706@qq.com</a></li>
+      <li><a href="https://github.com/room0815">github.com/room0815</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
